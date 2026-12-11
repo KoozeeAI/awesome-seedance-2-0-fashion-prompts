@@ -41,14 +41,56 @@ Seedance 2.0 is an AI video generation model. For fashion teams, it is relevant 
 
 | Metric | Count |
 | --- | ---: |
-| Total Prompts | 19 |
-| Video Prompts | 19 |
-| Product Categories | 7 |
-| Fashion Use Cases | 17 |
+| Total Prompts | 26 |
+| Video Prompts | 26 |
+| Product Categories | 9 |
+| Fashion Use Cases | 24 |
 
 ## ✨ Fashion Prompt Examples
 
-### No. 1: Designer Handbag UGC Haul Video
+### No. 1: Burgundy Leather Backpack Commercial
+
+#### ▶️ Video Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/amplify_video_thumb/2130518281559924736/img/hQFojKxyuQM0tq7D.jpg" width="460" alt="Burgundy Leather Backpack Commercial">
+</div>
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2130518281559924736/vid/avc1/1276x720/rl2LbL-eusBWoJOn.mp4)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Handbag · Luxury fashion product commercial · Video.
+
+#### 💬 Prompt Preview
+
+```
+Create a cinematic luxury fashion commercial featuring a premium burgundy leather backpack with black front pockets and elegant silver zippers. Set the scene inside a futuristic dark luxury showroom with subtle burgundy LED lighting.
+
+Start with a black-gloved hand holding a sleek remote control, revealing the backpack on a large illuminated display. Slowly zoom in to showcase the premium leather texture, metallic logo, detailed stitching, smooth zippers, and spacious interior compartments.
+
+Transition to a stylish model wearing a black futuristic outfit and helmet, carrying the backpack confidently. Use dramatic camera movements, smooth cinematic transitions, luxury product close-ups, realistic reflections, and premium commercial lighting.
+
+End with a stunning hero shot of the backpack and elegant text: "OWN YOUR STYLE".
+
+Ultra-realistic 3D product advertising, 4K quality, luxury brand aesthetic, cinematic atmosphere, sophisticated color grading.
+```
+
+**[View full prompt →](./cases/burgundy-leather-backpack-commercial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.0
+- **Media Type:** Video
+- **Fashion Use Case:** Luxury fashion product commercial
+- **Content Category:** Product Commercial
+- **Product Category:** Handbag
+- **Creator:** Rubi (@AIwithRubii)
+- **Source:** [View original source](https://x.com/AIwithRubii/status/2130518312232931400)
+
+---
+
+### No. 2: Designer Handbag UGC Haul Video
 
 #### ▶️ Video Preview
 
@@ -82,7 +124,7 @@ A stylish young woman showing off a designer handbag, holding it up and turning 
 
 ---
 
-### No. 2: Diamond Necklace Luxury Commercial
+### No. 3: Diamond Necklace Luxury Commercial
 
 #### ▶️ Video Preview
 
@@ -124,7 +166,7 @@ Extreme macro
 
 ---
 
-### No. 3: Embroidered Dress UGC Product Commercial
+### No. 4: Embroidered Dress UGC Product Commercial
 
 #### ▶️ Video Preview
 
@@ -166,7 +208,7 @@ She speaks directly to the camera:
 
 ---
 
-### No. 4: FILA Puffer Jacket Sportswear Commercial
+### No. 5: FILA Puffer Jacket Sportswear Commercial
 
 #### ▶️ Video Preview
 
@@ -217,7 +259,7 @@ The model throws the jacket onto her shoulders in one fluid motion, then quickly
 
 ---
 
-### No. 5: Fur Jacket Fashion Mugshot Campaign Video
+### No. 6: Fur Jacket Fashion Mugshot Campaign Video
 
 #### ▶️ Video Preview
 
@@ -274,7 +316,7 @@ Use smooth snap zooms and seamless whip transitions.
 
 ---
 
-### No. 6: Futuristic Sneaker Product Commercial
+### No. 7: Futuristic Sneaker Product Commercial
 
 #### ▶️ Video Preview
 
@@ -312,7 +354,41 @@ Next, show hands assembling the sneaker layer by layer with precise mechanical m
 
 ---
 
-### No. 7: Gemstone Necklace Luxury Commercial
+### No. 8: Garment Fabric Detail Product Commercial
+
+#### ▶️ Video Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/amplify_video_thumb/2086097685573177345/img/dviJT2odCVqz-PQJ.jpg" width="460" alt="Garment Fabric Detail Product Commercial">
+</div>
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2086097685573177345/vid/avc1/720x810/4UtLXuyKRPduuSoD.mp4?tag=14)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Other · Garment product showcase commercial · Video.
+
+#### 💬 Prompt Preview
+
+```
+Use the uploaded product image as the main reference. Keep the same garment, logo, colors, shape, proportions, fabric, and visible details throughout. Do not change the product or add extra clothing. Start with a close-up fabric reveal, then show the full product from the front in a pale gray concrete display space. Use clean cuts to show the fabric texture, main seam or panel, logo, and collar or other key detail. Return to the full front view, then add one thin warm-white light line moving around the product with a few small particles. Keep the product stable and front-facing. End in a tighter gray display space with the same product centered. Use slow camera movement, soft lighting, realistic fabric texture, and clear product details. No people, no voice-over, no extra objects.
+```
+
+**[View full prompt →](./cases/garment-fabric-detail-product-commercial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.0
+- **Media Type:** Video
+- **Fashion Use Case:** Garment product showcase commercial
+- **Content Category:** Product Commercial
+- **Product Category:** Other
+- **Creator:** insMind (@insmind_com)
+- **Source:** [View original source](https://x.com/insmind_com/status/2086097705340964918)
+
+---
+
+### No. 9: Gemstone Necklace Luxury Commercial
 
 #### ▶️ Video Preview
 
@@ -356,7 +432,7 @@ Soft cinematic lighting, warm golden tones, luxury commercial aesthetic, smooth 
 
 ---
 
-### No. 8: Gemstone Necklace Transformation Commercial
+### No. 10: Gemstone Necklace Transformation Commercial
 
 #### ▶️ Video Preview
 
@@ -390,7 +466,117 @@ Hyper-realistic cinematic video of a woman wearing a strapless royal blue dress.
 
 ---
 
-### No. 9: Jeweled Stiletto Transformation Video
+### No. 11: Holographic PVC Jacket Fashion Campaign
+
+#### ▶️ Video Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/amplify_video_thumb/2113964067908210688/img/0uFYXmhIplHN1Jex.jpg" width="460" alt="Holographic PVC Jacket Fashion Campaign">
+</div>
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2113964067908210688/vid/avc1/1080x1920/BZlU_rmgSAi7wiDE.mp4?tag=16)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Outerwear · Luxury fashion advertisement featuring a holographic PVC jacket · Video.
+
+#### 💬 Prompt Preview
+
+```
+✨🌟
+
+Holographic Sunshine Image Prompt with ImagineArt 2.0 model:
+
+Low-angle close-up fashion editorial shot from below against a deep cobalt-blue sky with a few soft white clouds, bright direct summer sunlight, warm golden flare. A young woman with sun-kissed glowing skin, honey-blonde hair pulled back with loose strands blowing wildly in the wind, one arm raised behind her head. She wears frameless clear rimless sunglasses with a sun glint, half-lidded eyes looking down at the lens, full glossy nude lips. She wears an oversized jacket in iridescent translucent holographic PVC, glowing peach, gold and aqua. Strong sunlight passes through the plastic, making it shimmer. 24mm lens, Y2K summer campaign vibe, dreamy, high fashion, film grain, warm and luminous colour grade.
+```
+
+**[View full prompt →](./cases/holographic-pvc-jacket-fashion-campaign.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.0
+- **Media Type:** Video
+- **Fashion Use Case:** Luxury fashion advertisement featuring a holographic PVC jacket
+- **Content Category:** Creative Fashion Video
+- **Product Category:** Outerwear
+- **Creator:** Carolina Delgado (@carolletta)
+- **Source:** [View original source](https://x.com/carolletta/status/2113964100166525208)
+
+---
+
+### No. 12: Holographic Vinyl Shirt Fashion Editorial
+
+#### ▶️ Video Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/amplify_video_thumb/2117210164298424320/img/4ANF72qFF3CmuDDG.jpg" width="460" alt="Holographic Vinyl Shirt Fashion Editorial">
+</div>
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2117210164298424320/vid/avc1/1080x1920/b19858RW_wP1rK6N.mp4?tag=16)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Tops · Fashion editorial video and beauty portrait featuring an iridescent vinyl shirt · Video.
+
+#### 💬 Prompt Preview
+
+```
+✨🌟
+
+Liquid Vinyl Image Prompt with ImagineArt 2.0 model:
+
+Close-up fashion beauty portrait, 35mm film look, soft daylight, muted powder-blue seamless backdrop. A young woman with tousled glossy black wavy bob, thick straight brows, light green-grey eyes with a confident, sultry gaze into the lens, light freckles across the nose and cheeks, dewy luminous skin with rosy flush, full plump glossy pink-nude lips slightly parted, one index finger with a nude manicure touching her lower lip. Small gold stud earring. She wears an oversized collared shirt in crinkled holographic iridescent vinyl, shimmering blue, teal, amber and coral reflections. Head tilted slightly, shoulder toward camera, 85mm lens, shallow depth of field, real skin texture and pores, fine film grain, soft pastel grade, editorial and minimal.
+```
+
+**[View full prompt →](./cases/holographic-vinyl-shirt-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.0
+- **Media Type:** Video
+- **Fashion Use Case:** Fashion editorial video and beauty portrait featuring an iridescent vinyl shirt
+- **Content Category:** Creative Fashion Video
+- **Product Category:** Tops
+- **Creator:** Carolina Delgado (@carolletta)
+- **Source:** [View original source](https://x.com/carolletta/status/2117210193830510691)
+
+---
+
+### No. 13: Ivory Handbag Luxury Commercial
+
+#### ▶️ Video Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/amplify_video_thumb/2129869877175574528/img/hcr7aWnVZnPB5LEN.jpg" width="460" alt="Ivory Handbag Luxury Commercial">
+</div>
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2129869877175574528/vid/avc1/720x1280/jZISJLxhJsBt4KiY.mp4)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Handbag · Luxury handbag fashion campaign · Video.
+
+#### 💬 Prompt Preview
+
+```
+A cinematic photorealistic luxury fashion campaign featuring a stylish young woman with straight black hair and bangs, wearing a black leather jacket, elegant brown trousers, and carrying a sophisticated ivory leather handbag with gold hardware. She walks confidently through a modern luxury glass building during golden hour. Warm sunlight streams through floor-to-ceiling windows, creating beautiful golden reflections and dramatic shadows. Include close-up shots of the handbag, gold details, and stylish poses. High-end fashion advertisement, editorial photography, natural skin texture, cinematic lighting, luxury aesthetic, ultra-realistic 4K quality.
+```
+
+**[View full prompt →](./cases/ivory-handbag-luxury-commercial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.0
+- **Media Type:** Video
+- **Fashion Use Case:** Luxury handbag fashion campaign
+- **Content Category:** Product Commercial
+- **Product Category:** Handbag
+- **Creator:** Rubi (@AIwithRubii)
+- **Source:** [View original source](https://x.com/AIwithRubii/status/2129869933492195369)
+
+---
+
+### No. 14: Jeweled Stiletto Transformation Video
 
 #### ▶️ Video Preview
 
@@ -424,7 +610,7 @@ A close-up vertical shot in 4K resolution depicting a magical transformation. A 
 
 ---
 
-### No. 10: Luxury Crocodile Leather Handbag Commercial
+### No. 15: Luxury Crocodile Leather Handbag Commercial
 
 #### ▶️ Video Preview
 
@@ -461,7 +647,7 @@ Ultra-realistic luxury fashion photography, cinematic studio lighting, editorial
 
 ---
 
-### No. 11: Mustard Yellow Dress Street Fashion Film
+### No. 16: Mustard Yellow Dress Street Fashion Film
 
 #### ▶️ Video Preview
 
@@ -495,7 +681,7 @@ Ultra-realistic cinematic street-fashion scene in a busy modern city, a graceful
 
 ---
 
-### No. 12: Parisian Dress Transformation Fashion Film
+### No. 17: Parisian Dress Transformation Fashion Film
 
 #### ▶️ Video Preview
 
@@ -530,7 +716,47 @@ Created a cinematic fashion transformation video featuring a beautiful young wom
 
 ---
 
-### No. 13: Pink Studded Hobo Bag Paris Fashion Campaign
+### No. 18: Pink Adidas Sneakers Urban Commercial
+
+#### ▶️ Video Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/amplify_video_thumb/2081688431675994112/img/nsRxlsRAKMNl1PpH.jpg" width="460" alt="Pink Adidas Sneakers Urban Commercial">
+</div>
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2081688431675994112/vid/avc1/1280x720/ZZxdQVDS_msOln6K.mp4?tag=29)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Shoes · Sneaker product commercial with fashion styling · Video.
+
+#### 💬 Prompt Preview
+
+```
+Create a premium 15-second cinematic Adidas sneaker commercial set in a gritty urban environment featuring vibrant colorful graffiti walls, modern concrete architecture, wide city streets, and a bold high-fashion streetwear aesthetic. The contrast between the rugged urban backdrop and the soft feminine styling creates a luxurious editorial campaign look.
+
+A beautiful Western woman in her mid-20s with long, voluminous wavy blonde hair, fair skin, striking blue eyes, and elegant natural makeup confidently enters the scene. She wears a stylish fitted baby pink mini dress with a modern sporty silhouette paired with matching baby pink Adidas sneakers featuring clean white accents and iconic three stripes. Her hair flows naturally with realistic wind physics, and her confident expression radiates elegance, energy, and authenticity.
+
+Shot 1 (0–2s):
+Open with a wide cinematic establishing shot of the colorful urban street lined with artistic graffiti murals, contemporary concrete buildings, an
+```
+...
+
+**[View full prompt →](./cases/pink-adidas-sneakers-urban-commercial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.0
+- **Media Type:** Video
+- **Fashion Use Case:** Sneaker product commercial with fashion styling
+- **Content Category:** Product Commercial
+- **Product Category:** Shoes
+- **Creator:** Sharon Riley (@Just_sharon7)
+- **Source:** [View original source](https://x.com/Just_sharon7/status/2081690464424493468)
+
+---
+
+### No. 19: Pink Studded Hobo Bag Paris Fashion Campaign
 
 #### ▶️ Video Preview
 
@@ -572,7 +798,7 @@ Scene 3 · 3 sec F
 
 ---
 
-### No. 14: Pinstripe Suit Executive Fashion Film
+### No. 20: Pinstripe Suit Executive Fashion Film
 
 #### ▶️ Video Preview
 
@@ -609,7 +835,7 @@ Moody cinematic lighting, wet reflections, sharp fashion phot
 
 ---
 
-### No. 15: Pixel Outfit Transformation Video
+### No. 21: Pixel Outfit Transformation Video
 
 #### ▶️ Video Preview
 
@@ -666,7 +892,7 @@ head movement
 
 ---
 
-### No. 16: Racing Suit Luxury Motorsport Commercial
+### No. 22: Racing Suit Luxury Motorsport Commercial
 
 #### ▶️ Video Preview
 
@@ -705,7 +931,7 @@ Visual Style: Photorealistic, luxury motorsport aesthetic, bold red lighting, 8K
 
 ---
 
-### No. 17: Streetwear Bag Paris Fashion Campaign
+### No. 23: Streetwear Bag Paris Fashion Campaign
 
 #### ▶️ Video Preview
 
@@ -748,7 +974,7 @@ Scene 3 · 3 sec F
 
 ---
 
-### No. 18: White Couture Bridal Runway Film
+### No. 24: White Couture Bridal Runway Film
 
 #### ▶️ Video Preview
 
@@ -785,7 +1011,57 @@ A breathtaking female haute couture bridal model walks confidently and gracefull
 
 ---
 
-### No. 19: Y2K Vanity Fashion Editorial Video
+### No. 25: Y2K Forest Outfit Dress-Up Video
+
+#### ▶️ Video Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/amplify_video_thumb/2092471631302004736/img/4SsWS0kfBhT-p4Na.jpg" width="460" alt="Y2K Forest Outfit Dress-Up Video">
+</div>
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2092471631302004736/vid/avc1/720x1280/Y3TN5J9adoDcrxM8.mp4)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Interactive dress-up outfit transition and final outfit showcase · Video.
+
+#### 💬 Prompt Preview
+
+```
+【风格】复古像素换装游戏穿搭短片（Pixel Dress-Up Game），真人时尚摄影（Photorealistic Fashion Video），Y2K森系早秋穿搭，奶油棕色调，4K高清，30fps，像素动画与真人画面结合
+【时长】15秒
+【画幅】9:16竖屏
+【场景】暖灰色居家卧室兼试衣区，浅米色地毯；左侧摆放黄铜阅读灯、深蓝细条纹扶手椅、白色兔子抱枕和圆形木边几，边几上放一杯咖啡；中央后方有一株绿植；右侧是白色房门，门上挂深棕托特包和灰棕色衣物，旁边摆放浅木色藤编玻璃柜
+【角色】@  命名为“米娅”。下文只使用“米娅”代称；面孔、肤色、五官和身材比例严格匹配参考图，全程保持同一身份，换装时不得换脸或改变身体比例
+【声音】轻快复古电子音乐混合8-bit游戏音效；机械爪移动、加载完成、鼠标点击、单品装备和通关提示分别对应清晰音效；无对白、无真人字幕
+
+【全局摄影】
+固定竖屏全身镜头，正面略高机位轻微俯拍，约24–28mm手机广角，米娅从头到鞋完整入画。摄影机全程不推、不拉、不摇、不移；人物和家具位置稳定，所有视觉节奏来自像素动画、鼠标移动和卡点硬切换装。
+
+[00:00-00:02.80] 镜头1：像素机械爪投放角色（Pixel Claw Entrance）
+
+【开场钩子】
+第一帧是空房间。一个巨大的棕白色像素机械爪从画面右上方快速进入，同时把米娅从画面右侧水平吊运进来。
+
+【初始穿着】
+```
+...
+
+**[View full prompt →](./cases/y2k-forest-outfit-dress-up-video.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.0
+- **Media Type:** Video
+- **Fashion Use Case:** Interactive dress-up outfit transition and final outfit showcase
+- **Content Category:** Outfit Transition
+- **Product Category:** Mixed Fashion
+- **Creator:** John (@johnAGI168)
+- **Source:** [View original source](https://x.com/johnAGI168/status/2092472542783021455)
+
+---
+
+### No. 26: Y2K Vanity Fashion Editorial Video
 
 #### ▶️ Video Preview
 

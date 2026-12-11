@@ -1,6 +1,17 @@
 {
-  "case_count": 19,
+  "case_count": 26,
   "cases": [
+    {
+      "content_category": "Product Commercial",
+      "fashion_use_case": "Luxury fashion product commercial",
+      "filename": "burgundy-leather-backpack-commercial.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-0",
+      "product_category": "Handbag",
+      "raw_model": "Seedance 2.0",
+      "source_path": "cases/burgundy-leather-backpack-commercial.md",
+      "title": "Burgundy Leather Backpack Commercial"
+    },
     {
       "content_category": "Talking Head / UGC",
       "fashion_use_case": "Handbag product showcase in UGC fashion haul",
@@ -69,6 +80,17 @@
     },
     {
       "content_category": "Product Commercial",
+      "fashion_use_case": "Garment product showcase commercial",
+      "filename": "garment-fabric-detail-product-commercial.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-0",
+      "product_category": "Other",
+      "raw_model": "Seedance 2.0",
+      "source_path": "cases/garment-fabric-detail-product-commercial.md",
+      "title": "Garment Fabric Detail Product Commercial"
+    },
+    {
+      "content_category": "Product Commercial",
       "fashion_use_case": "Luxury jewelry product commercial",
       "filename": "gemstone-necklace-luxury-commercial.md",
       "media_type": "Video",
@@ -88,6 +110,39 @@
       "raw_model": "Seedance 2.0",
       "source_path": "cases/gemstone-necklace-transformation-commercial.md",
       "title": "Gemstone Necklace Transformation Commercial"
+    },
+    {
+      "content_category": "Creative Fashion Video",
+      "fashion_use_case": "Luxury fashion advertisement featuring a holographic PVC jacket",
+      "filename": "holographic-pvc-jacket-fashion-campaign.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-0",
+      "product_category": "Outerwear",
+      "raw_model": "Seedance 2.0",
+      "source_path": "cases/holographic-pvc-jacket-fashion-campaign.md",
+      "title": "Holographic PVC Jacket Fashion Campaign"
+    },
+    {
+      "content_category": "Creative Fashion Video",
+      "fashion_use_case": "Fashion editorial video and beauty portrait featuring an iridescent vinyl shirt",
+      "filename": "holographic-vinyl-shirt-fashion-editorial.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-0",
+      "product_category": "Tops",
+      "raw_model": "Seedance 2.0",
+      "source_path": "cases/holographic-vinyl-shirt-fashion-editorial.md",
+      "title": "Holographic Vinyl Shirt Fashion Editorial"
+    },
+    {
+      "content_category": "Product Commercial",
+      "fashion_use_case": "Luxury handbag fashion campaign",
+      "filename": "ivory-handbag-luxury-commercial.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-0",
+      "product_category": "Handbag",
+      "raw_model": "Seedance 2.0",
+      "source_path": "cases/ivory-handbag-luxury-commercial.md",
+      "title": "Ivory Handbag Luxury Commercial"
     },
     {
       "content_category": "Creative Fashion Video",
@@ -132,6 +187,17 @@
       "raw_model": "Seedance 2.0",
       "source_path": "cases/parisian-dress-transformation-fashion-film.md",
       "title": "Parisian Dress Transformation Fashion Film"
+    },
+    {
+      "content_category": "Product Commercial",
+      "fashion_use_case": "Sneaker product commercial with fashion styling",
+      "filename": "pink-adidas-sneakers-urban-commercial.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-0",
+      "product_category": "Shoes",
+      "raw_model": "Seedance 2.0",
+      "source_path": "cases/pink-adidas-sneakers-urban-commercial.md",
+      "title": "Pink Adidas Sneakers Urban Commercial"
     },
     {
       "content_category": "Cinematic Campaign",
@@ -198,6 +264,17 @@
       "raw_model": "Seedance 2.0",
       "source_path": "cases/white-couture-bridal-runway-film.md",
       "title": "White Couture Bridal Runway Film"
+    },
+    {
+      "content_category": "Outfit Transition",
+      "fashion_use_case": "Interactive dress-up outfit transition and final outfit showcase",
+      "filename": "y2k-forest-outfit-dress-up-video.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-0",
+      "product_category": "Mixed Fashion",
+      "raw_model": "Seedance 2.0",
+      "source_path": "cases/y2k-forest-outfit-dress-up-video.md",
+      "title": "Y2K Forest Outfit Dress-Up Video"
     },
     {
       "content_category": "Creative Fashion Video",

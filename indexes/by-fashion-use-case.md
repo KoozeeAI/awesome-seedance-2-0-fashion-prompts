@@ -24,6 +24,10 @@ Explore prompts by their intended fashion use case.
 
 - [Y2K Vanity Fashion Editorial Video](../cases/y2k-vanity-fashion-editorial-video.md)
 
+### Fashion editorial video and beauty portrait featuring an iridescent vinyl shirt (1)
+
+- [Holographic Vinyl Shirt Fashion Editorial](../cases/holographic-vinyl-shirt-fashion-editorial.md)
+
 ### Fashion Film (2)
 
 - [Mustard Yellow Dress Street Fashion Film](../cases/mustard-yellow-dress-street-fashion-film.md)
@@ -37,21 +41,41 @@ Explore prompts by their intended fashion use case.
 
 - [Futuristic Sneaker Product Commercial](../cases/futuristic-sneaker-product-commercial.md)
 
+### Garment product showcase commercial (1)
+
+- [Garment Fabric Detail Product Commercial](../cases/garment-fabric-detail-product-commercial.md)
+
 ### Handbag product showcase in UGC fashion haul (1)
 
 - [Designer Handbag UGC Haul Video](../cases/designer-handbag-ugc-haul-video.md)
+
+### Interactive dress-up outfit transition and final outfit showcase (1)
+
+- [Y2K Forest Outfit Dress-Up Video](../cases/y2k-forest-outfit-dress-up-video.md)
 
 ### Jewelry product transformation showcase (1)
 
 - [Gemstone Necklace Transformation Commercial](../cases/gemstone-necklace-transformation-commercial.md)
 
+### Luxury fashion advertisement featuring a holographic PVC jacket (1)
+
+- [Holographic PVC Jacket Fashion Campaign](../cases/holographic-pvc-jacket-fashion-campaign.md)
+
 ### Luxury fashion editorial campaign video with rapid outfit and styling detail showcases (1)
 
 - [Fur Jacket Fashion Mugshot Campaign Video](../cases/fur-jacket-fashion-mugshot-campaign-video.md)
 
+### Luxury fashion product commercial (1)
+
+- [Burgundy Leather Backpack Commercial](../cases/burgundy-leather-backpack-commercial.md)
+
 ### Luxury handbag collection commercial (1)
 
 - [Luxury Crocodile Leather Handbag Commercial](../cases/luxury-crocodile-leather-handbag-commercial.md)
+
+### Luxury handbag fashion campaign (1)
+
+- [Ivory Handbag Luxury Commercial](../cases/ivory-handbag-luxury-commercial.md)
 
 ### Luxury jewelry product commercial (2)
 
@@ -65,6 +89,10 @@ Explore prompts by their intended fashion use case.
 ### Outfit transition with pixel effects and identity-preserved garment changes (1)
 
 - [Pixel Outfit Transformation Video](../cases/pixel-outfit-transformation-video.md)
+
+### Sneaker product commercial with fashion styling (1)
+
+- [Pink Adidas Sneakers Urban Commercial](../cases/pink-adidas-sneakers-urban-commercial.md)
 
 ### Sportswear fashion commercial (1)
 

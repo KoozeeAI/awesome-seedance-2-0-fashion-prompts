@@ -11,18 +11,26 @@ Explore prompts by the fashion product featured in each case.
 - [Parisian Dress Transformation Fashion Film](../cases/parisian-dress-transformation-fashion-film.md)
 - [White Couture Bridal Runway Film](../cases/white-couture-bridal-runway-film.md)
 
-### Outerwear (1)
+### Tops (1)
+
+- [Holographic Vinyl Shirt Fashion Editorial](../cases/holographic-vinyl-shirt-fashion-editorial.md)
+
+### Outerwear (2)
 
 - [FILA Puffer Jacket Sportswear Commercial](../cases/fila-puffer-jacket-sportswear-commercial.md)
+- [Holographic PVC Jacket Fashion Campaign](../cases/holographic-pvc-jacket-fashion-campaign.md)
 
-### Shoes (2)
+### Shoes (3)
 
 - [Futuristic Sneaker Product Commercial](../cases/futuristic-sneaker-product-commercial.md)
 - [Jeweled Stiletto Transformation Video](../cases/jeweled-stiletto-transformation-video.md)
+- [Pink Adidas Sneakers Urban Commercial](../cases/pink-adidas-sneakers-urban-commercial.md)
 
-### Handbag (3)
+### Handbag (5)
 
+- [Burgundy Leather Backpack Commercial](../cases/burgundy-leather-backpack-commercial.md)
 - [Designer Handbag UGC Haul Video](../cases/designer-handbag-ugc-haul-video.md)
+- [Ivory Handbag Luxury Commercial](../cases/ivory-handbag-luxury-commercial.md)
 - [Luxury Crocodile Leather Handbag Commercial](../cases/luxury-crocodile-leather-handbag-commercial.md)
 - [Pink Studded Hobo Bag Paris Fashion Campaign](../cases/pink-studded-hobo-bag-paris-fashion-campaign.md)
 
@@ -37,9 +45,14 @@ Explore prompts by the fashion product featured in each case.
 - [Pinstripe Suit Executive Fashion Film](../cases/pinstripe-suit-executive-fashion-film.md)
 - [Pixel Outfit Transformation Video](../cases/pixel-outfit-transformation-video.md)
 
-### Mixed Fashion (4)
+### Mixed Fashion (5)
 
 - [Fur Jacket Fashion Mugshot Campaign Video](../cases/fur-jacket-fashion-mugshot-campaign-video.md)
 - [Racing Suit Luxury Motorsport Commercial](../cases/racing-suit-luxury-motorsport-commercial.md)
 - [Streetwear Bag Paris Fashion Campaign](../cases/streetwear-bag-paris-fashion-campaign.md)
+- [Y2K Forest Outfit Dress-Up Video](../cases/y2k-forest-outfit-dress-up-video.md)
 - [Y2K Vanity Fashion Editorial Video](../cases/y2k-vanity-fashion-editorial-video.md)
+
+### Other (1)
+
+- [Garment Fabric Detail Product Commercial](../cases/garment-fabric-detail-product-commercial.md)
