@@ -4,7 +4,7 @@ Explore curated Seedance 2.0 fashion video prompts for apparel advertising, prod
 
 Browse visual examples here, then open each Case page for the complete, unchanged Original Prompt.
 
-**[Explore Seedance 2.0 fashion prompts on KOOZEE →](https://koozee.ai/prompts)**
+**[Seedance 2.0 Fashion Prompt Library](https://koozee.ai/prompts/seedance-2-0)**
 
 ## 📚 Table of Contents
 
@@ -1120,8 +1120,12 @@ Explore Seedance 2.0 fashion video prompts for campaign films, product commercia
 
 Discover a fashion prompt → review the result → open the complete prompt → create with KOOZEE.
 
+- [Explore KOOZEE](https://koozee.ai/)
+- [Start Creating](https://koozee.ai/app)
+
 ## 🔗 More Prompt Libraries
 
+- [Nano Banana 3 Fashion Prompts](https://github.com/KoozeeAI/awesome-nano-banana-3-fashion-prompts)
 - [Nano Banana Pro Fashion Prompts](https://github.com/KoozeeAI/awesome-nano-banana-pro-fashion-prompts)
 - [Kling 4.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-kling-4-fashion-prompts)
 - [GPT Image 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-5-fashion-prompts)
